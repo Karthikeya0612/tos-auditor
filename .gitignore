@@ -1,0 +1,17 @@
+# Python Virtual Env & Caching
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/temp_uploads/
+
+# Local Chroma Vector Database Data
+backend/chroma_db/
+
+# Frontend Dependencies & Build Output
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Local Environment Secret Keys
+.env
+backend/.env
